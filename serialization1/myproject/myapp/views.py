@@ -10,4 +10,4 @@ def studentlist(r):
 
         serializer = studentSerializer (student, many = True)
 
-        return JsonResponse (serializers.data,safe=False)
+        return JsonResponse (serializer.data,safe=False)
